@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChessWin</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header>
+ <section class="streak card"><div id="flame">🔥</div><div><b id="streak">0</b><span>win streak</span><small>Best <i id="best">0</i></small></div>
+  <div class="sbtn"><button id="win">+ Win</button><button id="loss">Loss</button></div></section>
+ <h1>♞ ChessWin</h1>
+ <div class="seg" id="mode"><button data-m="2d" class="on">2D</button><button data-m="3d">3D</button></div>
+</header>
+<main>
+ <div class="arena"><div class="eval"><div id="fill"></div></div>
+  <div class="stage"><div id="board"><div id="squares"></div><svg id="arrow" viewBox="0 0 8 8"></svg><div id="pieces"></div></div></div></div>
+ <aside>
+  <section class="card"><h2>I’m playing</h2><div class="seg wide" id="side"><button data-s="w" class="on">♔ White</button><button data-s="b">♚ Black</button></div></section>
+  <section class="card best"><h2 id="turn"></h2><div id="tip"></div><small id="score"></small><button id="go">Play best move</button></section>
+  <section class="card hist"><h2>Move history</h2><ol id="moves"></ol>
+   <div class="row"><button id="undo">↶ Undo</button><button id="redo">↷ Redo</button></div>
+   <div class="row"><button id="new">New game</button><button id="flip">Flip board</button></div>
+   <label>Pawns promote to <select id="promo"><option value="q">Queen</option><option value="r">Rook</option><option value="b">Bishop</option><option value="n">Knight</option></select></label></section>
+ </aside>
+</main>
+<div id="toast"></div><canvas id="confetti"></canvas>
+<script src="lib/chess.js"></script><script src="lib/engine.js"></script><script src="app.js"></script></body></html>
